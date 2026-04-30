@@ -1,0 +1,55 @@
+
+
+body
+{
+    background : linear-gradient(to bottom, #f5f5f5, #dcdcdc);
+     
+      background-image: radial-gradient(#b0b0b0 1px, transparent 1px);
+       background-size: 20px 20px; 
+      
+    color: rgb(s13, 13, 14);
+
+}
+
+.Achievements
+{
+   
+    display : flex;
+    gap : 5px;
+    background-color: rgb(212, 206, 246);
+    flex-wrap: nowrap;
+    
+}
+
+.Achievement1
+{
+    border: 1px solid black;
+    background-color: rgb(220, 211, 211)
+}
+
+.Achievement2
+{
+    border: 1px solid rgb(125, 54, 99);
+    background-color: #ffff005c;
+}
+
+.Achievement3
+{
+    border: 1px solid rgb(80, 154, 119);
+    background-color: #e96f57a6;
+}
+
+.Achievement4
+{
+    border: 1px solid rgb(48, 132, 48);
+    background-color: #89cbe55c;
+}
+
+.Achievement5
+{
+    border: 1px solid goldenrod;
+    background-color: rgb(176, 132, 218);
+}
+
+
+
